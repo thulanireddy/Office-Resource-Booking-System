@@ -45,9 +45,9 @@ This repository includes:
 ## Team Members
 - P. Roshini
 - P. Jyothi Varsha
-- P. Thulani
+- P. Thulani Reddy
 - P. Keerthana
-- P. Alekhya
+- P. Alekhya Sri
 
 ## Project Details
 **Course:** Software Engineering Laboratory  
